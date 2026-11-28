@@ -2742,3 +2742,9 @@
 {"injury_body_part": null, "injury_status": null, "name": "Woody Marks", "player_id": "12474", "practice_participation": null, "recorded_at": "2026-11-27T22:21:14Z", "team": "Quantum Ferrets", "week": 12}
 {"injury_body_part": "Shoulder", "injury_status": "Out", "name": "Parker Washington", "player_id": "9487", "practice_participation": null, "recorded_at": "2026-11-27T22:21:14Z", "team": "Turbo Llamas", "week": 12}
 {"injury_body_part": "Back", "injury_status": "Questionable", "name": "Quinnen Williams", "player_id": "6118", "practice_participation": null, "recorded_at": "2026-11-27T22:21:14Z", "team": "Turbo Llamas", "week": 12}
+{"injury_body_part": "Hamstring", "injury_status": "IR", "name": "A.J. Brown", "player_id": "5859", "practice_participation": null, "recorded_at": "2026-11-28T21:23:41Z", "team": "Cosmic Badgers", "week": 12}
+{"injury_body_part": "Ankle", "injury_status": "Out", "name": "Brock Purdy", "player_id": "8183", "practice_participation": null, "recorded_at": "2026-11-28T21:23:41Z", "team": "Iron Wombats", "week": 12}
+{"injury_body_part": null, "injury_status": null, "name": "Geno Smith", "player_id": "1373", "practice_participation": null, "recorded_at": "2026-11-28T21:23:41Z", "team": "Iron Wombats", "week": 12}
+{"injury_body_part": "Back", "injury_status": "Questionable", "name": "Blake Cashman", "player_id": "6217", "practice_participation": null, "recorded_at": "2026-11-28T21:23:41Z", "team": "Quantum Ferrets", "week": 12}
+{"injury_body_part": null, "injury_status": null, "name": "Braelon Allen", "player_id": "11576", "practice_participation": null, "recorded_at": "2026-11-28T21:23:41Z", "team": "Quantum Ferrets", "week": 12}
+{"injury_body_part": null, "injury_status": null, "name": "Jakobi Meyers", "player_id": "5947", "practice_participation": null, "recorded_at": "2026-11-28T21:23:41Z", "team": "Quantum Ferrets", "week": 12}
