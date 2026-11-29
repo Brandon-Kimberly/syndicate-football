@@ -2750,3 +2750,7 @@
 {"injury_body_part": null, "injury_status": null, "name": "Jakobi Meyers", "player_id": "5947", "practice_participation": null, "recorded_at": "2026-11-28T21:23:41Z", "team": "Quantum Ferrets", "week": 12}
 {"injury_body_part": "Hamstring", "injury_status": "Out", "name": "Tee Higgins", "player_id": "6801", "practice_participation": null, "recorded_at": "2026-11-29T16:57:28Z", "team": "Polar Yetis", "week": 12}
 {"injury_body_part": "Back", "injury_status": "Out", "name": "Blake Cashman", "player_id": "6217", "practice_participation": null, "recorded_at": "2026-11-29T16:57:28Z", "team": "Quantum Ferrets", "week": 12}
+{"injury_body_part": "Knee", "injury_status": "Questionable", "name": "Ollie Gordon II", "player_id": "12495", "practice_participation": null, "recorded_at": "2026-11-29T21:28:55Z", "team": "Neon Walruses", "week": 12}
+{"injury_body_part": null, "injury_status": null, "name": "Brian Thomas Jr.", "player_id": "11631", "practice_participation": null, "recorded_at": "2026-11-29T21:28:55Z", "team": "Polar Yetis", "week": 12}
+{"injury_body_part": null, "injury_status": null, "name": "Samaje Perine", "player_id": "4147", "practice_participation": null, "recorded_at": "2026-11-29T21:28:55Z", "team": "Quantum Ferrets", "week": 12}
+{"injury_body_part": "Eye", "injury_status": "Questionable", "name": "Will Anderson Jr.", "player_id": "10892", "practice_participation": null, "recorded_at": "2026-11-29T21:28:55Z", "team": "Rocket Pandas", "week": 12}
