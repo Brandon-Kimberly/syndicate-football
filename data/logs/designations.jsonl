@@ -2754,3 +2754,5 @@
 {"injury_body_part": null, "injury_status": null, "name": "Brian Thomas Jr.", "player_id": "11631", "practice_participation": null, "recorded_at": "2026-11-29T21:28:55Z", "team": "Polar Yetis", "week": 12}
 {"injury_body_part": null, "injury_status": null, "name": "Samaje Perine", "player_id": "4147", "practice_participation": null, "recorded_at": "2026-11-29T21:28:55Z", "team": "Quantum Ferrets", "week": 12}
 {"injury_body_part": "Eye", "injury_status": "Questionable", "name": "Will Anderson Jr.", "player_id": "10892", "practice_participation": null, "recorded_at": "2026-11-29T21:28:55Z", "team": "Rocket Pandas", "week": 12}
+{"injury_body_part": "Knee", "injury_status": "Questionable", "name": "David Bailey", "player_id": "13363", "practice_participation": null, "recorded_at": "2026-11-29T21:53:07Z", "team": "Quantum Ferrets", "week": 12}
+{"injury_body_part": "Ankle", "injury_status": "Questionable", "name": "Joe Burrow", "player_id": "6770", "practice_participation": null, "recorded_at": "2026-11-29T21:53:07Z", "team": "Rocket Pandas", "week": 12}
