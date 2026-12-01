@@ -11,7 +11,7 @@ Jinja2==3.1.6
 Werkzeug==3.1.9
 MarkupSafe==3.0.4
 itsdangerous==2.2.0
-click==8.5.0
+click==8.5.1
 blinker==1.9.0
 # The browser test layer (tests/test_webui_browser.py, docs/WEB_UI_ROADMAP.md UI-E1) drives
 # the INSTALLED Edge through Playwright's channel="msedge" -- no browser download, so
