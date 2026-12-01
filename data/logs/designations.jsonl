@@ -2756,3 +2756,7 @@
 {"injury_body_part": "Eye", "injury_status": "Questionable", "name": "Will Anderson Jr.", "player_id": "10892", "practice_participation": null, "recorded_at": "2026-11-29T21:28:55Z", "team": "Rocket Pandas", "week": 12}
 {"injury_body_part": "Knee", "injury_status": "Questionable", "name": "David Bailey", "player_id": "13363", "practice_participation": null, "recorded_at": "2026-11-29T21:53:07Z", "team": "Quantum Ferrets", "week": 12}
 {"injury_body_part": "Ankle", "injury_status": "Questionable", "name": "Joe Burrow", "player_id": "6770", "practice_participation": null, "recorded_at": "2026-11-29T21:53:07Z", "team": "Rocket Pandas", "week": 12}
+{"injury_body_part": "Shoulder", "injury_status": "Questionable", "name": "Zach Charbonnet", "player_id": "9753", "practice_participation": null, "recorded_at": "2026-12-01T04:15:32Z", "team": "Crimson Marmots", "week": 12}
+{"injury_body_part": "Calf", "injury_status": "Questionable", "name": "Cam Skattebo", "player_id": "12481", "practice_participation": null, "recorded_at": "2026-12-01T04:15:32Z", "team": "Iron Wombats", "week": 12}
+{"injury_body_part": "Shoulder", "injury_status": "Questionable", "name": "Deebo Samuel Sr.", "player_id": "5872", "practice_participation": null, "recorded_at": "2026-12-01T04:15:32Z", "team": "Iron Wombats", "week": 12}
+{"injury_body_part": "Knee", "injury_status": "Questionable", "name": "Antonio Williams", "player_id": "13301", "practice_participation": null, "recorded_at": "2026-12-01T04:15:32Z", "team": "Polar Yetis", "week": 12}
