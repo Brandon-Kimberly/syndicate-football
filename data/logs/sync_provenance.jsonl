@@ -271,3 +271,4 @@
 {"espn_rows": 103, "git_commit": "3a0e64d", "schema_version": 1, "season": "2026", "synced_at": "2026-12-02T11:59:55Z", "total_rows": 136, "week": 13}
 {"espn_rows": 103, "git_commit": "a3627e7", "schema_version": 1, "season": "2026", "synced_at": "2026-12-02T12:46:38Z", "total_rows": 136, "week": 13}
 {"espn_rows": 100, "git_commit": "cce3c61", "schema_version": 1, "season": "2026", "synced_at": "2026-12-03T16:05:35Z", "total_rows": 137, "week": 13}
+{"espn_rows": 100, "git_commit": "c969464", "schema_version": 1, "season": "2026", "synced_at": "2026-12-03T16:43:10Z", "total_rows": 137, "week": 13}
