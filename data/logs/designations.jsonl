@@ -2972,3 +2972,12 @@
 {"injury_body_part": null, "injury_status": null, "name": "Joe Burrow", "player_id": "6770", "practice_participation": null, "recorded_at": "2026-12-06T17:03:31Z", "team": "Rocket Pandas", "week": 13}
 {"injury_body_part": null, "injury_status": null, "name": "Josiah Trotter", "player_id": "13379", "practice_participation": null, "recorded_at": "2026-12-06T17:03:31Z", "team": "Rocket Pandas", "week": 13}
 {"injury_body_part": null, "injury_status": null, "name": "Quinnen Williams", "player_id": "6118", "practice_participation": null, "recorded_at": "2026-12-06T17:03:31Z", "team": "Turbo Llamas", "week": 13}
+{"injury_body_part": null, "injury_status": null, "name": "Romeo Doubs", "player_id": "8121", "practice_participation": null, "recorded_at": "2026-12-06T21:30:55Z", "team": "Cosmic Badgers", "week": 13}
+{"injury_body_part": "Arm", "injury_status": "Questionable", "name": "Jameson Williams", "player_id": "8148", "practice_participation": null, "recorded_at": "2026-12-06T21:30:55Z", "team": "Crimson Marmots", "week": 13}
+{"injury_body_part": "Undisclosed", "injury_status": "Questionable", "name": "Quinshon Judkins", "player_id": "12512", "practice_participation": null, "recorded_at": "2026-12-06T21:30:55Z", "team": "Crimson Marmots", "week": 13}
+{"injury_body_part": "Ankle", "injury_status": "Questionable", "name": "Carson Schwesinger", "player_id": "12578", "practice_participation": null, "recorded_at": "2026-12-06T21:30:55Z", "team": "Iron Wombats", "week": 13}
+{"injury_body_part": "Arm", "injury_status": "Questionable", "name": "Drake London", "player_id": "8112", "practice_participation": null, "recorded_at": "2026-12-06T21:30:55Z", "team": "Iron Wombats", "week": 13}
+{"injury_body_part": null, "injury_status": null, "name": "RJ Harvey", "player_id": "12489", "practice_participation": null, "recorded_at": "2026-12-06T21:30:55Z", "team": "Iron Wombats", "week": 13}
+{"injury_body_part": null, "injury_status": null, "name": "DeVonta Smith", "player_id": "7525", "practice_participation": null, "recorded_at": "2026-12-06T21:30:55Z", "team": "Quantum Ferrets", "week": 13}
+{"injury_body_part": "Ankle", "injury_status": "Questionable", "name": "Jahmyr Gibbs", "player_id": "9221", "practice_participation": null, "recorded_at": "2026-12-06T21:30:55Z", "team": "Quantum Ferrets", "week": 13}
+{"injury_body_part": "Ankle", "injury_status": "Out", "name": "Jayden Daniels", "player_id": "11566", "practice_participation": null, "recorded_at": "2026-12-06T21:30:55Z", "team": "Quantum Ferrets", "week": 13}
