@@ -2963,3 +2963,12 @@
 {"injury_body_part": "Shoulder", "injury_status": "Questionable", "name": "Romeo Doubs", "player_id": "8121", "practice_participation": null, "recorded_at": "2026-12-05T21:32:23Z", "team": "Cosmic Badgers", "week": 13}
 {"injury_body_part": "Shoulder", "injury_status": "Questionable", "name": "Tank Dell", "player_id": "9502", "practice_participation": null, "recorded_at": "2026-12-05T21:32:23Z", "team": "Cosmic Badgers", "week": 13}
 {"injury_body_part": "Knee", "injury_status": "Out", "name": "Demetrius Knight Jr.", "player_id": "12617", "practice_participation": null, "recorded_at": "2026-12-05T21:32:23Z", "team": "Rocket Pandas", "week": 13}
+{"injury_body_part": "Knee", "injury_status": "Questionable", "name": "RJ Harvey", "player_id": "12489", "practice_participation": null, "recorded_at": "2026-12-06T17:03:31Z", "team": "Iron Wombats", "week": 13}
+{"injury_body_part": null, "injury_status": null, "name": "Emanuel Wilson", "player_id": "11435", "practice_participation": null, "recorded_at": "2026-12-06T17:03:31Z", "team": "Neon Walruses", "week": 13}
+{"injury_body_part": null, "injury_status": null, "name": "Josh Jacobs", "player_id": "5850", "practice_participation": null, "recorded_at": "2026-12-06T17:03:31Z", "team": "Polar Yetis", "week": 13}
+{"injury_body_part": null, "injury_status": null, "name": "Makai Lemon", "player_id": "13294", "practice_participation": null, "recorded_at": "2026-12-06T17:03:31Z", "team": "Polar Yetis", "week": 13}
+{"injury_body_part": "Hamstring", "injury_status": "Out", "name": "Tee Higgins", "player_id": "6801", "practice_participation": null, "recorded_at": "2026-12-06T17:03:31Z", "team": "Polar Yetis", "week": 13}
+{"injury_body_part": null, "injury_status": null, "name": "Christian Watson", "player_id": "8167", "practice_participation": null, "recorded_at": "2026-12-06T17:03:31Z", "team": "Quantum Ferrets", "week": 13}
+{"injury_body_part": null, "injury_status": null, "name": "Joe Burrow", "player_id": "6770", "practice_participation": null, "recorded_at": "2026-12-06T17:03:31Z", "team": "Rocket Pandas", "week": 13}
+{"injury_body_part": null, "injury_status": null, "name": "Josiah Trotter", "player_id": "13379", "practice_participation": null, "recorded_at": "2026-12-06T17:03:31Z", "team": "Rocket Pandas", "week": 13}
+{"injury_body_part": null, "injury_status": null, "name": "Quinnen Williams", "player_id": "6118", "practice_participation": null, "recorded_at": "2026-12-06T17:03:31Z", "team": "Turbo Llamas", "week": 13}
