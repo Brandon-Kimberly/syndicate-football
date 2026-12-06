@@ -2981,3 +2981,4 @@
 {"injury_body_part": null, "injury_status": null, "name": "DeVonta Smith", "player_id": "7525", "practice_participation": null, "recorded_at": "2026-12-06T21:30:55Z", "team": "Quantum Ferrets", "week": 13}
 {"injury_body_part": "Ankle", "injury_status": "Questionable", "name": "Jahmyr Gibbs", "player_id": "9221", "practice_participation": null, "recorded_at": "2026-12-06T21:30:55Z", "team": "Quantum Ferrets", "week": 13}
 {"injury_body_part": "Ankle", "injury_status": "Out", "name": "Jayden Daniels", "player_id": "11566", "practice_participation": null, "recorded_at": "2026-12-06T21:30:55Z", "team": "Quantum Ferrets", "week": 13}
+{"injury_body_part": "Lower Leg", "injury_status": "Out", "name": "Carson Schwesinger", "player_id": "12578", "practice_participation": null, "recorded_at": "2026-12-06T21:59:42Z", "team": "Iron Wombats", "week": 13}
