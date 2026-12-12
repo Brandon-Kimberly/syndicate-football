@@ -3185,3 +3185,12 @@
 {"injury_body_part": null, "injury_status": null, "name": "Blake Cashman", "player_id": "6217", "practice_participation": null, "recorded_at": "2026-12-11T06:49:54Z", "team": "Quantum Ferrets", "week": 14}
 {"injury_body_part": null, "injury_status": null, "name": "Jayden Daniels", "player_id": "11566", "practice_participation": null, "recorded_at": "2026-12-11T06:49:54Z", "team": "Quantum Ferrets", "week": 14}
 {"injury_body_part": null, "injury_status": null, "name": "Mike Gesicki", "player_id": "4993", "practice_participation": null, "recorded_at": "2026-12-11T06:49:54Z", "team": "Quantum Ferrets", "week": 14}
+{"injury_body_part": "Knee", "injury_status": "Out", "name": "Greg Rousseau", "player_id": "7627", "practice_participation": null, "recorded_at": "2026-12-12T06:47:12Z", "team": "Cosmic Badgers", "week": 14}
+{"injury_body_part": null, "injury_status": null, "name": "Kyren Williams", "player_id": "8150", "practice_participation": null, "recorded_at": "2026-12-12T06:47:12Z", "team": "Cosmic Badgers", "week": 14}
+{"injury_body_part": "Concussion", "injury_status": "Out", "name": "Quinshon Judkins", "player_id": "12512", "practice_participation": null, "recorded_at": "2026-12-12T06:47:12Z", "team": "Crimson Marmots", "week": 14}
+{"injury_body_part": null, "injury_status": null, "name": "Cam Skattebo", "player_id": "12481", "practice_participation": null, "recorded_at": "2026-12-12T06:47:12Z", "team": "Iron Wombats", "week": 14}
+{"injury_body_part": null, "injury_status": null, "name": "Jaylen Wright", "player_id": "11643", "practice_participation": null, "recorded_at": "2026-12-12T06:47:12Z", "team": "Neon Walruses", "week": 14}
+{"injury_body_part": "Ankle", "injury_status": "IR", "name": "Jeremiyah Love", "player_id": "13287", "practice_participation": null, "recorded_at": "2026-12-12T06:47:12Z", "team": "Neon Walruses", "week": 14}
+{"injury_body_part": "Ankle", "injury_status": "Doubtful", "name": "Ollie Gordon II", "player_id": "12495", "practice_participation": null, "recorded_at": "2026-12-12T06:47:12Z", "team": "Neon Walruses", "week": 14}
+{"injury_body_part": null, "injury_status": null, "name": "Boye Mafe", "player_id": "8343", "practice_participation": null, "recorded_at": "2026-12-12T06:47:12Z", "team": "Polar Yetis", "week": 14}
+{"injury_body_part": null, "injury_status": null, "name": "Matthew Golden", "player_id": "12501", "practice_participation": null, "recorded_at": "2026-12-12T06:47:12Z", "team": "Turbo Llamas", "week": 14}
