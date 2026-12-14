@@ -3196,3 +3196,14 @@
 {"injury_body_part": null, "injury_status": null, "name": "Matthew Golden", "player_id": "12501", "practice_participation": null, "recorded_at": "2026-12-12T06:47:12Z", "team": "Turbo Llamas", "week": 14}
 {"injury_body_part": null, "injury_status": null, "name": "Derrick Barnes", "player_id": "7726", "practice_participation": null, "recorded_at": "2026-12-13T05:23:54Z", "team": "Cosmic Badgers", "week": 14}
 {"injury_body_part": null, "injury_status": null, "name": "Raheim Sanders", "player_id": "12472", "practice_participation": null, "recorded_at": "2026-12-13T05:23:54Z", "team": "Crimson Marmots", "week": 14}
+{"injury_body_part": "Knee", "injury_status": "Out", "name": "D'Andre Swift", "player_id": "6790", "practice_participation": null, "recorded_at": "2026-12-14T04:38:22Z", "team": "Cosmic Badgers", "week": 14}
+{"injury_body_part": "Quadriceps", "injury_status": "Questionable", "name": "Caleb Douglas", "player_id": "13296", "practice_participation": null, "recorded_at": "2026-12-14T04:38:22Z", "team": "Iron Wombats", "week": 14}
+{"injury_body_part": null, "injury_status": null, "name": "Deebo Samuel Sr.", "player_id": "5872", "practice_participation": null, "recorded_at": "2026-12-14T04:38:22Z", "team": "Iron Wombats", "week": 14}
+{"injury_body_part": null, "injury_status": null, "name": "Brock Bowers", "player_id": "11604", "practice_participation": null, "recorded_at": "2026-12-14T04:38:22Z", "team": "Neon Walruses", "week": 14}
+{"injury_body_part": null, "injury_status": null, "name": "Isiah Pacheco", "player_id": "8205", "practice_participation": null, "recorded_at": "2026-12-14T04:38:22Z", "team": "Neon Walruses", "week": 14}
+{"injury_body_part": "Ankle", "injury_status": "Out", "name": "Ollie Gordon II", "player_id": "12495", "practice_participation": null, "recorded_at": "2026-12-14T04:38:22Z", "team": "Neon Walruses", "week": 14}
+{"injury_body_part": "Hamstring", "injury_status": "Questionable", "name": "Patrick Mahomes", "player_id": "4046", "practice_participation": null, "recorded_at": "2026-12-14T04:38:22Z", "team": "Neon Walruses", "week": 14}
+{"injury_body_part": null, "injury_status": null, "name": "Myles Garrett", "player_id": "3973", "practice_participation": null, "recorded_at": "2026-12-14T04:38:22Z", "team": "Polar Yetis", "week": 14}
+{"injury_body_part": "Ribs", "injury_status": "Out", "name": "Sione Vaki", "player_id": "11729", "practice_participation": null, "recorded_at": "2026-12-14T04:38:22Z", "team": "Polar Yetis", "week": 14}
+{"injury_body_part": "Ankle", "injury_status": "Out", "name": "Jahmyr Gibbs", "player_id": "9221", "practice_participation": null, "recorded_at": "2026-12-14T04:38:22Z", "team": "Quantum Ferrets", "week": 14}
+{"injury_body_part": "Knee", "injury_status": "Out", "name": "Tucker Kraft", "player_id": "9484", "practice_participation": null, "recorded_at": "2026-12-14T04:38:22Z", "team": "Turbo Llamas", "week": 14}
