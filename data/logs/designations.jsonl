@@ -3397,3 +3397,12 @@
 {"injury_body_part": null, "injury_status": null, "name": "Jason Sanders", "player_id": "5119", "practice_participation": null, "recorded_at": "2026-12-17T18:18:33Z", "team": "Polar Yetis", "week": 15}
 {"injury_body_part": "Undisclosed", "injury_status": "Questionable", "name": "Christian Watson", "player_id": "8167", "practice_participation": null, "recorded_at": "2026-12-17T18:40:25Z", "team": "Quantum Ferrets", "week": 15}
 {"injury_body_part": "Ribs", "injury_status": "Questionable", "name": "Joe Burrow", "player_id": "6770", "practice_participation": null, "recorded_at": "2026-12-17T21:29:45Z", "team": "Rocket Pandas", "week": 15}
+{"injury_body_part": "Knee", "injury_status": "Questionable", "name": "Rhamondre Stevenson", "player_id": "7611", "practice_participation": null, "recorded_at": "2026-12-18T18:25:20Z", "team": "Cosmic Badgers", "week": 15}
+{"injury_body_part": "Knee", "injury_status": "Questionable", "name": "Zach Charbonnet", "player_id": "9753", "practice_participation": null, "recorded_at": "2026-12-18T18:25:20Z", "team": "Crimson Marmots", "week": 15}
+{"injury_body_part": null, "injury_status": null, "name": "Caleb Douglas", "player_id": "13296", "practice_participation": null, "recorded_at": "2026-12-18T18:25:20Z", "team": "Iron Wombats", "week": 15}
+{"injury_body_part": "Ankle", "injury_status": "Questionable", "name": "Isiah Pacheco", "player_id": "8205", "practice_participation": null, "recorded_at": "2026-12-18T18:25:20Z", "team": "Neon Walruses", "week": 15}
+{"injury_body_part": null, "injury_status": null, "name": "Patrick Mahomes", "player_id": "4046", "practice_participation": null, "recorded_at": "2026-12-18T18:25:20Z", "team": "Neon Walruses", "week": 15}
+{"injury_body_part": "Concussion", "injury_status": "Out", "name": "Trevor Lawrence", "player_id": "7523", "practice_participation": null, "recorded_at": "2026-12-18T18:25:20Z", "team": "Polar Yetis", "week": 15}
+{"injury_body_part": "Achilles", "injury_status": "Out", "name": "Mike Evans", "player_id": "2216", "practice_participation": null, "recorded_at": "2026-12-18T18:25:20Z", "team": "Rocket Pandas", "week": 15}
+{"injury_body_part": "Ankle", "injury_status": "Out", "name": "Bucky Irving", "player_id": "11584", "practice_participation": null, "recorded_at": "2026-12-18T18:25:20Z", "team": "Turbo Llamas", "week": 15}
+{"injury_body_part": null, "injury_status": null, "name": "Parker Washington", "player_id": "9487", "practice_participation": null, "recorded_at": "2026-12-18T18:25:20Z", "team": "Turbo Llamas", "week": 15}
