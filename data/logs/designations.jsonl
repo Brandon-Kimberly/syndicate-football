@@ -3406,3 +3406,5 @@
 {"injury_body_part": "Achilles", "injury_status": "Out", "name": "Mike Evans", "player_id": "2216", "practice_participation": null, "recorded_at": "2026-12-18T18:25:20Z", "team": "Rocket Pandas", "week": 15}
 {"injury_body_part": "Ankle", "injury_status": "Out", "name": "Bucky Irving", "player_id": "11584", "practice_participation": null, "recorded_at": "2026-12-18T18:25:20Z", "team": "Turbo Llamas", "week": 15}
 {"injury_body_part": null, "injury_status": null, "name": "Parker Washington", "player_id": "9487", "practice_participation": null, "recorded_at": "2026-12-18T18:25:20Z", "team": "Turbo Llamas", "week": 15}
+{"injury_body_part": "Ankle", "injury_status": "Out", "name": "Isiah Pacheco", "player_id": "8205", "practice_participation": null, "recorded_at": "2026-12-19T17:56:54Z", "team": "Neon Walruses", "week": 15}
+{"injury_body_part": null, "injury_status": null, "name": "Jahmyr Gibbs", "player_id": "9221", "practice_participation": null, "recorded_at": "2026-12-19T17:56:54Z", "team": "Quantum Ferrets", "week": 15}
