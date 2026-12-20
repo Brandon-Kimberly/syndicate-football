@@ -181,7 +181,11 @@ def append_predictions_log(week, season_outcomes, outlook, path=None, manifest=N
         "season_outcomes": season_outcomes,
         "matchups": [{"a": m.get("a"), "b": m.get("b"), "p_a": m.get("p_a"), "p_b": m.get("p_b"),
                       "se": m.get("se")} for m in (outlook.get("matchups") or [])],
-        "median": {t: {"opponent": d.get("opponent"), "p_beat_median": d.get("p_beat_median"),
+        # #69: a playoff week has no median game, so its row carries no median probability --
+        # the accuracy tools skip a None, and would otherwise score it against a result that
+        # does not exist. The points forecast (expected_total, sd_total) still stands.
+        "median": {t: {"opponent": d.get("opponent"),
+                       "p_beat_median": None if outlook.get("playoffs") else d.get("p_beat_median"),
                        "expected_total": d.get("expected_total"), "sd_total": d.get("sd_total"),
                        # 2026-10-11: the lineup behind the total and the three factors of each
                        # player's expectation (baseline x environment x script), so a gap between
@@ -199,6 +203,8 @@ def append_predictions_log(week, season_outcomes, outlook, path=None, manifest=N
     }
     if provenance is not None:
         record["provenance"] = provenance
+    if outlook.get("playoffs"):
+        record["playoffs"] = True          # #69; absent on regular-season rows, as before
     import json as _json
     ensure_dir_for(path)
     with open(path, "a", encoding="utf-8") as handle:
@@ -506,6 +512,12 @@ def gate_export_fresh(week, step_started):
 
 
 # ---------------------------------------------------------------------------- digest
+# #69: printed over the league section in a playoff week (weeks 15-16).
+PLAYOFF_LEAGUE_NOTE = ("Playoff week: the pairings are the title and consolation bracket games. "
+                       "There is no median game in the playoffs, so P(>= median) is shown for reference only "
+                       "and is not logged as a forecast.")
+
+
 # B2: the standing caveat on every screen-derived trade number.
 SCREEN_ONLY_NOTE = (
     "**These are SCREEN numbers, not measurements** (B2). The acceptance rule is a one-week optimal-lineup proxy with a 0.1x bench weight; it cannot price injury cover or bye cover across a season, and in week 3 it disagreed with the paired simulation four times out of four. `Their screen gain` is the least reliable of them -- a guess about another manager's roster. Run `py -3.10 -m scripts.evaluate_trade` before acting on anything here.")
@@ -780,6 +792,8 @@ def render_digest(report, team, week):
     lg = res.get("league")
     if lg:
         md += [f"## League this week -- all matchups (n={lg.get('n')}, {'cross-roster copula' if lg.get('cross') else 'per-roster copula'})", ""]
+        if lg.get("playoffs"):
+            md += [PLAYOFF_LEAGUE_NOTE, ""]
         md += [_table(["Matchup", "P(A wins)", "P(B wins)", "± SE", "A expected", "B expected", "Margin std dev"],
                       [[f"{m['a']} v {m['b']}", f"{100 * m['p_a']:.1f}%", f"{100 * m['p_b']:.1f}%", f"{100 * m['se']:.1f}",
                         f"{m['a_expected']:.1f}", f"{m['b_expected']:.1f}", f"{m['margin_sd']:.1f}"] for m in lg["matchups"]]), ""]
@@ -1133,6 +1147,8 @@ def render_html(report, team, week, embed=False, anchor_dir=None):
     if lg:
         cop = "cross-roster copula" if lg.get("cross") else "per-roster copula"
         out.append(f'<h2 id="league">League this week -- all matchups <span class="note">(n={T(lg.get("n"))}, {cop})</span></h2>')
+        if lg.get("playoffs"):
+            out.append(f'<p class="note">{escape(PLAYOFF_LEAGUE_NOTE)}</p>')
         out.append(html_table(["Matchup", "P(A wins)", "P(B wins)", "± SE", "A expected", "B expected", "Margin std dev"],
                               [[f"{m['a']} v {m['b']}", f"{100 * m['p_a']:.1f}%", f"{100 * m['p_b']:.1f}%", f"{100 * m['se']:.1f}",
                                 f"{m['a_expected']:.1f}", f"{m['b_expected']:.1f}", f"{m['margin_sd']:.1f}"] for m in lg["matchups"]]))

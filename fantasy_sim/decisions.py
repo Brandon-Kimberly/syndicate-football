@@ -1169,12 +1169,33 @@ def sample_week_matrix(engine, groups, week, n, seed=None, cross=True, starter_e
     return M, names
 
 
+def week_pairings(engine, week):
+    """(pairs, playoffs) for `week`: [(team_a, team_b), ...] and whether they came from the bracket.
+
+    Weeks 1-14 come from league_schedule.json, as they always have. It holds the regular season
+    only, so from week 15 (issue #69: every canonical run from 2026-12-16 died here) the pairings
+    are the playoff bracket sync writes (F3): the title bracket's "rounds" plus Sleeper's losers
+    bracket as "consolation", both at round = week - playoff_week_start + 1, keeping only games
+    whose two sides Sleeper has filled. An older bracket file without "consolation" gives just
+    the title games; no bracket at all gives no pairs, and the callers fail loud on that."""
+    sched = engine.league_schedule or []
+    pairs = sched[week - 1] if 0 < week <= len(sched) else []
+    if pairs:
+        return [tuple(p) for p in pairs], False
+    bracket = getattr(engine, "playoff_bracket", None) or {}
+    start = bracket.get("playoff_week_start") or (len(sched) + 1)
+    rnd = week - int(start) + 1
+    games = [g for g in (bracket.get("rounds") or []) + (bracket.get("consolation") or [])
+             if g.get("round") == rnd and g.get("t1") and g.get("t2")]
+    return [(g["t1"], g["t2"]) for g in games], bool(games)
+
+
 def matchup_lineups(engine, team, week, opponent=None, sims=5000, seed=None, cross=True, k=0.5,
                     stack_bonus=2.0, opponent_lineup=None, max_iter=30):
     if team not in engine.rosters:
         raise KeyError(f"unknown team {team!r}")
     if opponent is None:
-        pairs = engine.league_schedule[week - 1] if week - 1 < len(engine.league_schedule) else []
+        pairs, _playoffs = week_pairings(engine, week)
         for a, b in pairs:
             if team in (a, b):
                 opponent = b if a == team else a
@@ -1833,9 +1854,10 @@ evaluate_logged_trade = evaluate_logged_transaction
 # same machinery matchup_lineups uses for my matchup, applied to all pairings, so the two
 # sections agree by construction. Genuinely new computation: only the loop over pairings.
 def league_week_outlook(engine, week, sims=5000, seed=None, cross=True):
-    pairs = engine.league_schedule[week - 1] if week - 1 < len(engine.league_schedule) else []
+    pairs, playoffs = week_pairings(engine, week)
     if not pairs:
-        raise ValueError(f"no scheduled pairings for week {week}")
+        raise ValueError(f"no scheduled pairings for week {week}: not in league_schedule.json and no "
+                         f"filled game for that week in playoff_bracket.json (re-run the sync)")
     teams = list(engine.team_names)
     groups = [list(engine.rosters[t]) for t in teams]
     M, names = sample_week_matrix(engine, groups, week, sims, seed=seed, cross=cross)
@@ -1904,6 +1926,10 @@ def league_week_outlook(engine, week, sims=5000, seed=None, cross=True):
                        for nm, s_ in sorted(lineups[t], key=lambda x: x[1])],
         }
     return {"week": week, "n": sims, "cross": cross, "matchups": matchups, "teams": team_rows,
+            # #69: True when the pairings came from the playoff bracket. There is no median
+            # game in the playoffs; p_beat_median is still computed (display) but is not a
+            # forecast of anything, and append_predictions_log drops it from the record.
+            "playoffs": playoffs,
             # C2: {team: [{"slot", "mean"}]} for rosters that could not fill a slot and are
             # modelled at the engine's streamer rather than at zero.
             "streamed_teams": streamed,
