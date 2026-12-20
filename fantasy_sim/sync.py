@@ -2926,5 +2926,23 @@ def generate_playoff_bracket(league_info, roster_map):
     if len(r1) == 2:
         m1, m2 = sorted(r1, key=lambda e: e["match"])
         payload["seeds"] = [m1["t1"], m2["t1"], m2["t2"], m1["t2"]]
+    # #69: the eliminated teams' games (Sleeper's /losers_bracket), same entry shape, so the
+    # weekly report can pair all eight teams in weeks 15-16 (decisions.week_pairings). The
+    # engine reads only "rounds" and "seeds"; this key is additive. A failure here keeps the
+    # title bracket and warns: the report then shows the title games only.
+    payload["consolation"] = []
+    try:
+        resp = requests.get(f"{BASE_URL}/league/{LEAGUE_ID}/losers_bracket", timeout=8)
+        losers = resp.json() if resp.status_code == 200 else None
+        for m in sorted(losers or [], key=lambda x: (x.get("r", 0), x.get("m", 0))):
+            entry = {"round": m.get("r"), "match": m.get("m"), "t1": name(m.get("t1")), "t2": name(m.get("t2")),
+                     "winner": name(m.get("w")), "loser": name(m.get("l"))}
+            if m.get("p") is not None:
+                entry["place"] = m.get("p")
+            payload["consolation"].append(entry)
+    except Exception as ex:                                     # noqa: BLE001 -- never break a sync
+        payload["consolation"] = []
+        logging.warning("PLAYOFF BRACKET: consolation (losers bracket) fetch failed (%s); the title "
+                        "bracket is written without it.", ex)
     save_json(PLAYOFF_BRACKET_FILE, payload)
     return payload
