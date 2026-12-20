@@ -103,5 +103,31 @@ class TestWeekPage(unittest.TestCase):
         self.assertEqual([t for t in DEV_TERMS if t in visible_text(self.get("simple"))], [])
 
 
+@unittest.skipUnless(HAS_FLASK, "flask not installed")
+class TestWeekPageInThePlayoffs(TestWeekPage):
+    """A run started inside the playoffs simulates no regular-season week, so the engine writes
+    every team's weekly-score percentiles as None on purpose (F3: undefined, not zero). The week
+    page took the max of those Nones and raised, which failed the public-site build after the
+    week-15 canonical run (2026-12-20). Both views must render; the score column is left out."""
+
+    def setUp(self):
+        super().setUp()
+        m = os.path.join(self.td.name, "data", "weeks", "week_03", "syndicate_comprehensive_matrix_week_3.json")
+        with open(m, encoding="utf-8") as fh:
+            mx = json.load(fh)
+        mx["weekly_score_percentiles"] = {t: {"mean": None, "std": None, "p10_floor": None, "p90_ceiling": None,
+                                              "regular_season_banked": True} for t in TEAMS}
+        with open(m, "w", encoding="utf-8") as fh:
+            json.dump(mx, fh)
+
+    def test_the_page_renders_in_both_views_without_a_score_range(self):
+        for mode in ("dev", "simple"):
+            with self.subTest(mode=mode):
+                body = self.get(mode)
+                sec = body[body.index("Floors and ceilings"):]
+                sec = sec[:sec.index("</section>")]
+                self.assertEqual(sec.count('class="rng"'), 8, "the season-wins range still draws, one per team")
+
+
 if __name__ == "__main__":
     unittest.main()
