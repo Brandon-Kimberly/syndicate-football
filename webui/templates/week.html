@@ -92,10 +92,11 @@
 <section>
 <h2><svg class="i c-warm"><use href="#i-pulse"/></svg> Floors and ceilings <span class="hint">season wins and weekly score: a bad year · typical · a great year{% if dev %} (p10 · p50 · p90){% endif %}</span></h2>
 {% set names = rows|map(attribute='team')|list if rows else wins_dist.keys()|list %}
-{% set wmax = [(wins_dist.values()|map(attribute='p90_ceiling')|max if wins_dist else 1)|float, 1.0]|max %}
-{% set smax = [(score_pct.values()|map(attribute='p90_ceiling')|max if score_pct else 1)|float, 1.0]|max %}
+{% set wmax = ([1.0] + (wins_dist.values()|map(attribute='p90_ceiling')|reject('none')|map('float')|list))|max %}
+{# F3: a run started inside the playoffs writes these as None (undefined, not zero) #}
+{% set smax = ([1.0] + (score_pct.values()|map(attribute='p90_ceiling')|reject('none')|map('float')|list))|max %}
 <div class="scroller"><table><thead><tr><th>Team</th><th>Season wins</th><th class="num">Mean</th><th>Weekly score</th><th class="num">Mean</th></tr></thead><tbody>
-{% for t in names %}{% set w = wins_dist.get(t) or {} %}{% set s = score_pct.get(t) or {} %}<tr{% if t == my_team %} class="me"{% endif %}><td class="nm">{{ mark(t) }}{{ teamlink(t) }}</td>
+{% for t in names %}{% set w = wins_dist.get(t) or {} %}{% set s = score_pct.get(t) or {} %}{% if s.p90_ceiling is none %}{% set s = {} %}{% endif %}<tr{% if t == my_team %} class="me"{% endif %}><td class="nm">{{ mark(t) }}{{ teamlink(t) }}</td>
 <td>{% if w %}<span class="rng"><span class="bar"><i style="left:{{ (100 * (w.p10_floor or 0) / wmax)|round(1) }}%;width:{{ (100 * ((w.p90_ceiling or 0) - (w.p10_floor or 0)) / wmax)|round(1) }}%"></i><b style="left:{{ (100 * (w.p50_median or 0) / wmax)|round(1) }}%"></b></span><span class="n">{{ w.p10_floor|num(0) }} · {{ w.p50_median|num(0) }} · {{ w.p90_ceiling|num(0) }}</span></span>{% endif %}</td><td class="num">{{ w.expected_mean|num(1) }}</td>
 <td>{% if s %}<span class="rng"><span class="bar"><i style="left:{{ (100 * (s.p10_floor or 0) / smax)|round(1) }}%;width:{{ (100 * ((s.p90_ceiling or 0) - (s.p10_floor or 0)) / smax)|round(1) }}%;border-color:var(--warm);background:var(--warm-bg)"></i><b style="left:{{ (100 * (s.mean or 0) / smax)|round(1) }}%;background:var(--warm)"></b></span><span class="n">{{ s.p10_floor|num(0) }} · {{ s.mean|num(0) }} · {{ s.p90_ceiling|num(0) }}</span></span>{% endif %}</td><td class="num">{{ s.mean|num(1) }}{% if s.std %} <span class="muted tiny" title="the spread of a single week's score (one standard deviation), not a standard error">sd {{ s.std|num(0) }}</span>{% endif %}</td></tr>{% endfor %}
 </tbody></table></div>
