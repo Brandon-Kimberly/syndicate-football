@@ -42,3 +42,5 @@
 {"delta": 2.0, "explained_by_history": 65.0, "recorded_at": "2026-12-09T00:21:14Z", "roster_id": 4, "team": "Cosmic Badgers", "used": 63.0, "week": 14}
 {"delta": -10.0, "explained_by_history": 51.0, "recorded_at": "2026-12-15T11:00:42Z", "roster_id": 2, "team": "Rocket Pandas", "used": 61.0, "week": 15}
 {"delta": 2.0, "explained_by_history": 71.0, "recorded_at": "2026-12-15T11:00:42Z", "roster_id": 4, "team": "Cosmic Badgers", "used": 69.0, "week": 15}
+{"delta": -10.0, "explained_by_history": 58.0, "recorded_at": "2026-12-22T20:03:05Z", "roster_id": 2, "team": "Rocket Pandas", "used": 68.0, "week": 16}
+{"delta": 2.0, "explained_by_history": 71.0, "recorded_at": "2026-12-22T20:03:05Z", "roster_id": 4, "team": "Cosmic Badgers", "used": 69.0, "week": 16}
