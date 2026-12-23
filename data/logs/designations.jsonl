@@ -3617,3 +3617,4 @@
 {"injury_body_part": "Personal", "injury_status": "Doubtful", "name": "Bucky Irving", "player_id": "11584", "practice_participation": null, "recorded_at": "2026-12-23T19:26:11Z", "team": "Turbo Llamas", "week": 16}
 {"injury_body_part": "Ankle", "injury_status": "Questionable", "name": "Carnell Tate", "player_id": "13279", "practice_participation": null, "recorded_at": "2026-12-23T19:26:11Z", "team": "Turbo Llamas", "week": 16}
 {"injury_body_part": "Neck", "injury_status": "Questionable", "name": "Saquon Barkley", "player_id": "4866", "practice_participation": null, "recorded_at": "2026-12-23T19:26:11Z", "team": "Turbo Llamas", "week": 16}
+{"injury_body_part": null, "injury_status": null, "name": "Colston Loveland", "player_id": "12517", "practice_participation": null, "recorded_at": "2026-12-23T20:02:29Z", "team": "Polar Yetis", "week": 16}
