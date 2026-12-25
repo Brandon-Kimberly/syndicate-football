@@ -3641,3 +3641,6 @@
 {"injury_body_part": null, "injury_status": null, "name": "Samaje Perine", "player_id": "4147", "practice_participation": null, "recorded_at": "2026-12-24T22:10:51Z", "team": "Polar Yetis", "week": 16}
 {"injury_body_part": "Quadriceps", "injury_status": "Questionable", "name": "Jalen Coker", "player_id": "11646", "practice_participation": null, "recorded_at": "2026-12-24T22:10:51Z", "team": "Quantum Ferrets", "week": 16}
 {"injury_body_part": null, "injury_status": null, "name": "Joe Burrow", "player_id": "6770", "practice_participation": null, "recorded_at": "2026-12-24T22:10:51Z", "team": "Rocket Pandas", "week": 16}
+{"injury_body_part": null, "injury_status": null, "name": "Isaac TeSlaa", "player_id": "12535", "practice_participation": null, "recorded_at": "2026-12-25T19:29:11Z", "team": "Crimson Marmots", "week": 16}
+{"injury_body_part": null, "injury_status": null, "name": "Dillon Thieneman", "player_id": "13371", "practice_participation": null, "recorded_at": "2026-12-25T19:29:11Z", "team": "Quantum Ferrets", "week": 16}
+{"injury_body_part": "Ankle", "injury_status": "Questionable", "name": "Woody Marks", "player_id": "12474", "practice_participation": null, "recorded_at": "2026-12-25T19:29:11Z", "team": "Turbo Llamas", "week": 16}
