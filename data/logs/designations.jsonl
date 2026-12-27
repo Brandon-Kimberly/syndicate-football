@@ -3655,3 +3655,4 @@
 {"injury_body_part": "Knee", "injury_status": "Out", "name": "Kyle Monangai", "player_id": "12534", "practice_participation": null, "recorded_at": "2026-12-26T18:26:19Z", "team": "Polar Yetis", "week": 16}
 {"injury_body_part": "Knee", "injury_status": "Questionable", "name": "DJ Moore", "player_id": "4983", "practice_participation": null, "recorded_at": "2026-12-26T18:26:19Z", "team": "Rocket Pandas", "week": 16}
 {"injury_body_part": null, "injury_status": null, "name": "Keenan Allen", "player_id": "1479", "practice_participation": null, "recorded_at": "2026-12-26T18:26:19Z", "team": "Turbo Llamas", "week": 16}
+{"injury_body_part": "Ankle", "injury_status": "Out", "name": "Chase Brown", "player_id": "9224", "practice_participation": null, "recorded_at": "2026-12-27T15:18:48Z", "team": "Polar Yetis", "week": 16}
