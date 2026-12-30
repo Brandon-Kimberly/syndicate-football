@@ -3831,3 +3831,6 @@
 {"injury_body_part": "Achilles", "injury_status": "Questionable", "name": "Mike Evans", "player_id": "2216", "practice_participation": null, "recorded_at": "2026-12-30T20:01:42Z", "team": "Rocket Pandas", "week": 17}
 {"injury_body_part": "Ankle", "injury_status": "Questionable", "name": "Carnell Tate", "player_id": "13279", "practice_participation": null, "recorded_at": "2026-12-30T20:01:42Z", "team": "Turbo Llamas", "week": 17}
 {"injury_body_part": null, "injury_status": null, "name": "Woody Marks", "player_id": "12474", "practice_participation": null, "recorded_at": "2026-12-30T20:01:42Z", "team": "Turbo Llamas", "week": 17}
+{"injury_body_part": "Knee", "injury_status": "Questionable", "name": "Rhamondre Stevenson", "player_id": "7611", "practice_participation": null, "recorded_at": "2026-12-30T20:27:59Z", "team": "Cosmic Badgers", "week": 17}
+{"injury_body_part": null, "injury_status": null, "name": "Samaje Perine", "player_id": "4147", "practice_participation": null, "recorded_at": "2026-12-30T20:27:59Z", "team": "Polar Yetis", "week": 17}
+{"injury_body_part": "Groin", "injury_status": "Out", "name": "Kyle Hamilton", "player_id": "8339", "practice_participation": null, "recorded_at": "2026-12-30T20:27:59Z", "team": "Rocket Pandas", "week": 17}
