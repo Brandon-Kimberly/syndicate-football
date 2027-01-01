@@ -3848,3 +3848,7 @@
 {"injury_body_part": "Abdomen", "injury_status": "Questionable", "name": "Christian McCaffrey", "player_id": "4034", "practice_participation": null, "recorded_at": "2026-12-31T22:49:43Z", "team": "Neon Walruses", "week": 17}
 {"injury_body_part": null, "injury_status": null, "name": "Jacob Rodriguez", "player_id": "13453", "practice_participation": null, "recorded_at": "2026-12-31T22:49:43Z", "team": "Neon Walruses", "week": 17}
 {"injury_body_part": "Quadriceps", "injury_status": "Questionable", "name": "Josh Jacobs", "player_id": "5850", "practice_participation": null, "recorded_at": "2026-12-31T22:49:43Z", "team": "Polar Yetis", "week": 17}
+{"injury_body_part": "Concussion", "injury_status": "Doubtful", "name": "CeeDee Lamb", "player_id": "6786", "practice_participation": null, "recorded_at": "2027-01-01T21:01:58Z", "team": "Crimson Marmots", "week": 17}
+{"injury_body_part": null, "injury_status": null, "name": "Drake London", "player_id": "8112", "practice_participation": null, "recorded_at": "2027-01-01T21:01:58Z", "team": "Iron Wombats", "week": 17}
+{"injury_body_part": "Abdomen", "injury_status": "Doubtful", "name": "Christian McCaffrey", "player_id": "4034", "practice_participation": null, "recorded_at": "2027-01-01T21:01:58Z", "team": "Neon Walruses", "week": 17}
+{"injury_body_part": "Knee", "injury_status": "Out", "name": "DJ Moore", "player_id": "4983", "practice_participation": null, "recorded_at": "2027-01-01T21:01:58Z", "team": "Rocket Pandas", "week": 17}
